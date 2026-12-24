@@ -1,0 +1,22 @@
+SIRLI OLAM — TELEFONDA O‘RNATISH
+
+Bu papka PWA (brauzer orqali o‘rnatiladigan ilova) ko‘rinishidagi tayyor loyiha.
+
+MUHIM: PWA ni telefonga o‘rnatish uchun fayllarni HTTPS manzilida joylashtirish kerak. HTML faylni Telegramdan yuklab ochishning o‘zi yetarli emas.
+
+ANDROID:
+1. Papkadagi fayllarni bitta hostingga yuklang (masalan, HTTPS qo‘llaydigan statik hosting).
+2. Chrome’da saytni oching.
+3. Brauzer menyusidan “Install app” yoki “Add to Home screen” ni tanlang.
+
+IPHONE (iOS):
+1. Safari’da HTTPS sayt manzilini oching.
+2. Share (Ulashish) tugmasini bosing.
+3. “Add to Home Screen” / “Bosh ekranga qo‘shish” ni tanlang.
+
+ESLATMA:
+- Bu native APK yoki App Store IPA emas; PWA ilova.
+- O‘yinning multiplayer/server funksiyalari internetga bog‘liq bo‘lishi mumkin.
+- Offline rejim sahifa fayllarini keshlaydi, lekin server talab qiladigan funksiyalar internetsiz ishlamasligi mumkin.
+- Telefonlarda landshaft (gorizontal) rejim tavsiya qilinadi.
+- O‘zbekcha tarjima interfeysning asosiy yozuvlariga qo‘llanadi; jumboqlarning matni va ayrim maxsus nomlar asl holida qolishi mumkin.
